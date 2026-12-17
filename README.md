@@ -21,7 +21,7 @@ larger ones but still smooths out the sharp peaks.</sub>
 
 ## Research
 
-| | |
+| Where | What |
 |---|---|
 | **University of Manchester**<br>Dec 2025 – present, remote | Neural operators for nonlinear wave forecasting: model comparisons, ablations and long-rollout evaluation in PyTorch and JAX |
 | **IIT Kharagpur**<br>May 2025 – present | Aerodynamics of autorotating winged seeds: vertical wind tunnel design, high-speed video measurements and blade-element modelling |
